@@ -1,0 +1,17 @@
+# install PyTorch for your CUDA version first (tested: Python 3.12, torch 2.11 + CUDA 12.8)
+numpy
+scipy
+PyYAML
+pyquaternion
+spconv-cu126  # spconv 2.x built for your CUDA version
+easydict
+einops
+matplotlib
+opencv-python-headless
+shapely
+tensorboardX
+timm
+tqdm
+numba
+scikit-learn
+icecream

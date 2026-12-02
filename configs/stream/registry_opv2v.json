@@ -1,0 +1,56 @@
+{
+ "dataset": "opv2v",
+ "eval_range": [
+  140.8,
+  40.0
+ ],
+ "methods": {
+  "kacop": {
+   "family": "kacop",
+   "bytes": 1103,
+   "extrap": "own",
+   "max_cav": 5,
+   "comm_range": 70.0,
+   "infer_key": "kacop|seed0",
+   "timing_key": "kacop"
+  },
+  "kacop_s1": {
+   "family": "kacop",
+   "bytes": 1103,
+   "extrap": "own",
+   "max_cav": 5,
+   "comm_range": 70.0,
+   "infer_key": "kacop|seed1",
+   "timing_key": "kacop"
+  },
+  "kacop_s2": {
+   "family": "kacop",
+   "bytes": 1103,
+   "extrap": "own",
+   "max_cav": 5,
+   "comm_range": 70.0,
+   "infer_key": "kacop|seed2",
+   "timing_key": "kacop"
+  },
+  "token_merge": {
+   "family": "tm",
+   "tm_variant": "merge",
+   "bytes": 1103,
+   "extrap": "own",
+   "max_cav": 5,
+   "comm_range": 70.0,
+   "infer_key": "tm|merge",
+   "timing_key": "token_merge"
+  },
+  "token_merge_pn": {
+   "family": "tm",
+   "tm_variant": "merge_pn",
+   "bytes": 1103,
+   "extrap": "own",
+   "max_cav": 5,
+   "comm_range": 70.0,
+   "infer_key": "tm|merge_pn",
+   "timing_key": "token_merge"
+  }
+ }
+}

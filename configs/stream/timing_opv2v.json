@@ -1,0 +1,16 @@
+{
+ "_note": "per-frame compute times (s): c_send = sender detector + tokens, c_ego = ego detector, c_fuse = fusion; timeout = receiver wait for collaborator messages",
+ "timeout": 0.1,
+ "rows": {
+  "kacop": {
+   "c_send": 0.08360221206057465,
+   "c_ego": 0.048607599979732186,
+   "c_fuse": 0.04436872497899458
+  },
+  "token_merge": {
+   "c_send": 0.08360221206057465,
+   "c_ego": 0.07647147498209961,
+   "c_fuse": 0.005404125011409633
+  }
+ }
+}
